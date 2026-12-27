@@ -46,6 +46,8 @@ Changes 20261028T030000 → 20261031T030000
 Total: 7 changes — ...
 ```
 
+<img src="docs/demo.gif" alt="Terminal recording: apt-diff takes a baseline snapshot, the system changes (nginx.conf edited, a systemd unit appears), and apt-diff diff lists the three changes" width="100%">
+
 ## Why not etckeeper / apt-listchanges / git?
 
 Different jobs: `etckeeper` tracks /etc only, `apt-listchanges` shows

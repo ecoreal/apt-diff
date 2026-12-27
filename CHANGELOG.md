@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture.
 - Fixed: `--etc-max` existed only on `init`, so nightly `snapshot` runs
   silently fell back to the 2 MiB default. After `init --etc-max 4M`, every
   diff reported a phantom "etc-modified" for unchanged /etc files above 2 MiB
