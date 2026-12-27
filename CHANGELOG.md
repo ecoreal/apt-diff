@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.2 — 2026-12-27
 
 - **README demo.** A recorded terminal session (`docs/demo.gif`) captured against a synthetic fixture.
 - Fixed: `--etc-max` existed only on `init`, so nightly `snapshot` runs
